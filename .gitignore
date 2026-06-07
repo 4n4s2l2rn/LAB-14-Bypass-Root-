@@ -1,0 +1,27 @@
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+
+# Frida server binaries (heavy, not tracked)
+frida-server*
+*.xz
+*.gz
+
+# ADB / platform-tools
+platform-tools/
+
+# Logs
+*.log
